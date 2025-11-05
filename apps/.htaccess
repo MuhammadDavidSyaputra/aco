@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# 1. Tangani peta khusus → langsung ke peta.php
+RewriteRule ^peta$ peta.php [L]
+
+# 2. Tangani bagian admin seperti sebelumnya
+RewriteRule ^([a-zA-Z0-9]+)$ index.php?x=$1

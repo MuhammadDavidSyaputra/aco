@@ -1,0 +1,10 @@
+{
+  "rute_terbaik": [
+    "lokasi",
+    "matrix_km",
+    "matrix_menit",
+    "lokasi"
+  ],
+  "total_jarak_km": 0.8,
+  "total_waktu_menit": 1.2
+}

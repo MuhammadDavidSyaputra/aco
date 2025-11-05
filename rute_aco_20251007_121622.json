@@ -1,0 +1,961 @@
+{
+    "alternatives": [
+        {
+            "total_distance_km": 5.69,
+            "total_duration_min": 8.53,
+            "polyline": [
+                {
+                    "from": {
+                        "lat": 5.17735,
+                        "lng": 97.15241
+                    },
+                    "to": {
+                        "lat": 5.1789659,
+                        "lng": 97.1480544
+                    },
+                    "distance_km": 0.51,
+                    "duration_min": 0.77
+                },
+                {
+                    "from": {
+                        "lat": 5.1789659,
+                        "lng": 97.1480544
+                    },
+                    "to": {
+                        "lat": 5.1810627,
+                        "lng": 97.1451209
+                    },
+                    "distance_km": 0.4,
+                    "duration_min": 0.6
+                },
+                {
+                    "from": {
+                        "lat": 5.1810627,
+                        "lng": 97.1451209
+                    },
+                    "to": {
+                        "lat": 5.1807665,
+                        "lng": 97.1443592
+                    },
+                    "distance_km": 0.09,
+                    "duration_min": 0.14
+                },
+                {
+                    "from": {
+                        "lat": 5.1807665,
+                        "lng": 97.1443592
+                    },
+                    "to": {
+                        "lat": 5.180779,
+                        "lng": 97.1443629
+                    },
+                    "distance_km": 0.0,
+                    "duration_min": 0.0
+                },
+                {
+                    "from": {
+                        "lat": 5.180779,
+                        "lng": 97.1443629
+                    },
+                    "to": {
+                        "lat": 5.180477,
+                        "lng": 97.1403807
+                    },
+                    "distance_km": 0.44,
+                    "duration_min": 0.66
+                },
+                {
+                    "from": {
+                        "lat": 5.180477,
+                        "lng": 97.1403807
+                    },
+                    "to": {
+                        "lat": 5.1825022,
+                        "lng": 97.1398445
+                    },
+                    "distance_km": 0.23,
+                    "duration_min": 0.35
+                },
+                {
+                    "from": {
+                        "lat": 5.1825022,
+                        "lng": 97.1398445
+                    },
+                    "to": {
+                        "lat": 5.1823959,
+                        "lng": 97.1383146
+                    },
+                    "distance_km": 0.17,
+                    "duration_min": 0.25
+                },
+                {
+                    "from": {
+                        "lat": 5.1823959,
+                        "lng": 97.1383146
+                    },
+                    "to": {
+                        "lat": 5.1819566,
+                        "lng": 97.1390353
+                    },
+                    "distance_km": 0.09,
+                    "duration_min": 0.14
+                },
+                {
+                    "from": {
+                        "lat": 5.1819566,
+                        "lng": 97.1390353
+                    },
+                    "to": {
+                        "lat": 5.1790529,
+                        "lng": 97.1417385
+                    },
+                    "distance_km": 0.44,
+                    "duration_min": 0.66
+                },
+                {
+                    "from": {
+                        "lat": 5.1790529,
+                        "lng": 97.1417385
+                    },
+                    "to": {
+                        "lat": 5.179994,
+                        "lng": 97.1406809
+                    },
+                    "distance_km": 0.16,
+                    "duration_min": 0.24
+                },
+                {
+                    "from": {
+                        "lat": 5.179994,
+                        "lng": 97.1406809
+                    },
+                    "to": {
+                        "lat": 5.1774672,
+                        "lng": 97.139078
+                    },
+                    "distance_km": 0.33,
+                    "duration_min": 0.5
+                },
+                {
+                    "from": {
+                        "lat": 5.1774672,
+                        "lng": 97.139078
+                    },
+                    "to": {
+                        "lat": 5.1741101,
+                        "lng": 97.1367279
+                    },
+                    "distance_km": 0.46,
+                    "duration_min": 0.68
+                },
+                {
+                    "from": {
+                        "lat": 5.1741101,
+                        "lng": 97.1367279
+                    },
+                    "to": {
+                        "lat": 5.1740251,
+                        "lng": 97.1320675
+                    },
+                    "distance_km": 0.52,
+                    "duration_min": 0.77
+                },
+                {
+                    "from": {
+                        "lat": 5.1740251,
+                        "lng": 97.1320675
+                    },
+                    "to": {
+                        "lat": 5.1785885,
+                        "lng": 97.1372288
+                    },
+                    "distance_km": 0.76,
+                    "duration_min": 1.15
+                },
+                {
+                    "from": {
+                        "lat": 5.1785885,
+                        "lng": 97.1372288
+                    },
+                    "to": {
+                        "lat": 5.180774,
+                        "lng": 97.1343494
+                    },
+                    "distance_km": 0.4,
+                    "duration_min": 0.6
+                },
+                {
+                    "from": {
+                        "lat": 5.180774,
+                        "lng": 97.1343494
+                    },
+                    "to": {
+                        "lat": 5.17897,
+                        "lng": 97.1360797
+                    },
+                    "distance_km": 0.28,
+                    "duration_min": 0.42
+                },
+                {
+                    "from": {
+                        "lat": 5.17897,
+                        "lng": 97.1360797
+                    },
+                    "to": {
+                        "lat": 5.179011,
+                        "lng": 97.1361177
+                    },
+                    "distance_km": 0.01,
+                    "duration_min": 0.01
+                },
+                {
+                    "from": {
+                        "lat": 5.179011,
+                        "lng": 97.1361177
+                    },
+                    "to": {
+                        "lat": 5.1784953,
+                        "lng": 97.1326095
+                    },
+                    "distance_km": 0.39,
+                    "duration_min": 0.59
+                }
+            ],
+            "waypoints": [
+                {
+                    "name": "J&T Express Lhokseumawe",
+                    "lat": 5.17735,
+                    "lng": 97.15241
+                },
+                {
+                    "name": "toko anwar dinamo  no.135",
+                    "lat": 5.1789659,
+                    "lng": 97.1480544
+                },
+                {
+                    "name": "Kecamatan Banda Sakti  jl merdeka Timur no 135 mon geudong kecamatan banda sakti kota lhokseumawe,aceh 24351",
+                    "lat": 5.1810627,
+                    "lng": 97.1451209
+                },
+                {
+                    "name": "Ayam Geprek Om Win, Jalan Merdeka No.1, Kuta Blang",
+                    "lat": 5.1807665,
+                    "lng": 97.1443592
+                },
+                {
+                    "name": "Mon Geudong Lhokseumawe",
+                    "lat": 5.180779,
+                    "lng": 97.1443629
+                },
+                {
+                    "name": "JALAN MERDEKA TIMUR , MON GEUDONG KOTA LHOKSEUMAWE",
+                    "lat": 5.180477,
+                    "lng": 97.1403807
+                },
+                {
+                    "name": "Kantor Pelayanan Pajak Pratama Lhokseumawe, Jalan Merdeka No.146, Kuta Blang",
+                    "lat": 5.1825022,
+                    "lng": 97.1398445
+                },
+                {
+                    "name": "RS Yayasan Kasih Ibu, Jalan Merdeka Timur No.17, Kuta Blang",
+                    "lat": 5.1823959,
+                    "lng": 97.1383146
+                },
+                {
+                    "name": "Jl. Merdeka No. 146, Mon Geudong Kantor Pajak Lhokseumawe",
+                    "lat": 5.1819566,
+                    "lng": 97.1390353
+                },
+                {
+                    "name": "Islamic Center Lhokseumawe, Simpang Empat",
+                    "lat": 5.1790529,
+                    "lng": 97.1417385
+                },
+                {
+                    "name": "Badan Pertanahan Nasional Lhokseumawe, Mon Geudong. Kantor Pertanahan",
+                    "lat": 5.179994,
+                    "lng": 97.1406809
+                },
+                {
+                    "name": "jalan PWI 2 no 9, mongeudong lhokseumawe",
+                    "lat": 5.1774672,
+                    "lng": 97.139078
+                },
+                {
+                    "name": "Dinas Pekerjaan Umum dan Perumahan Rakyat Kota Lhokseumawe, Jl. Stadion, Mon Geudong",
+                    "lat": 5.1741101,
+                    "lng": 97.1367279
+                },
+                {
+                    "name": "CV. Berkat Harapan Kita, Jalan Merdeka Timur",
+                    "lat": 5.1740251,
+                    "lng": 97.1320675
+                },
+                {
+                    "name": "madina laundry no 53A mon geudong  jalan merdeka timur, no 53A Mon Geudong Lhokseumawe",
+                    "lat": 5.1785885,
+                    "lng": 97.1372288
+                },
+                {
+                    "name": "PT. Dunia Barusa - Dealer Toyota Lhokseumawe, Jalan Merdeka Barat No.76, Mon Geudong",
+                    "lat": 5.180774,
+                    "lng": 97.1343494
+                },
+                {
+                    "name": "OYO 2972 Wisma Sartika, Jalan Merdeka Timur No.131, Mon Geudong",
+                    "lat": 5.17897,
+                    "lng": 97.1360797
+                },
+                {
+                    "name": "PT. ACEH MANDIRI UTAMA, Jalan Merdeka Timur, Mon Geudong",
+                    "lat": 5.179011,
+                    "lng": 97.1361177
+                },
+                {
+                    "name": "Terminal Bus Lhokseumawe, Jalan Merdeka Barat No.58, Mon Geudong",
+                    "lat": 5.1784953,
+                    "lng": 97.1326095
+                }
+            ]
+        },
+        {
+            "total_distance_km": 5.7,
+            "total_duration_min": 8.55,
+            "polyline": [
+                {
+                    "from": {
+                        "lat": 5.17735,
+                        "lng": 97.15241
+                    },
+                    "to": {
+                        "lat": 5.1789659,
+                        "lng": 97.1480544
+                    },
+                    "distance_km": 0.51,
+                    "duration_min": 0.77
+                },
+                {
+                    "from": {
+                        "lat": 5.1789659,
+                        "lng": 97.1480544
+                    },
+                    "to": {
+                        "lat": 5.1810627,
+                        "lng": 97.1451209
+                    },
+                    "distance_km": 0.4,
+                    "duration_min": 0.6
+                },
+                {
+                    "from": {
+                        "lat": 5.1810627,
+                        "lng": 97.1451209
+                    },
+                    "to": {
+                        "lat": 5.180779,
+                        "lng": 97.1443629
+                    },
+                    "distance_km": 0.09,
+                    "duration_min": 0.13
+                },
+                {
+                    "from": {
+                        "lat": 5.180779,
+                        "lng": 97.1443629
+                    },
+                    "to": {
+                        "lat": 5.1807665,
+                        "lng": 97.1443592
+                    },
+                    "distance_km": 0.0,
+                    "duration_min": 0.0
+                },
+                {
+                    "from": {
+                        "lat": 5.1807665,
+                        "lng": 97.1443592
+                    },
+                    "to": {
+                        "lat": 5.1790529,
+                        "lng": 97.1417385
+                    },
+                    "distance_km": 0.35,
+                    "duration_min": 0.52
+                },
+                {
+                    "from": {
+                        "lat": 5.1790529,
+                        "lng": 97.1417385
+                    },
+                    "to": {
+                        "lat": 5.179994,
+                        "lng": 97.1406809
+                    },
+                    "distance_km": 0.16,
+                    "duration_min": 0.24
+                },
+                {
+                    "from": {
+                        "lat": 5.179994,
+                        "lng": 97.1406809
+                    },
+                    "to": {
+                        "lat": 5.180477,
+                        "lng": 97.1403807
+                    },
+                    "distance_km": 0.06,
+                    "duration_min": 0.09
+                },
+                {
+                    "from": {
+                        "lat": 5.180477,
+                        "lng": 97.1403807
+                    },
+                    "to": {
+                        "lat": 5.1774672,
+                        "lng": 97.139078
+                    },
+                    "distance_km": 0.36,
+                    "duration_min": 0.55
+                },
+                {
+                    "from": {
+                        "lat": 5.1774672,
+                        "lng": 97.139078
+                    },
+                    "to": {
+                        "lat": 5.180774,
+                        "lng": 97.1343494
+                    },
+                    "distance_km": 0.64,
+                    "duration_min": 0.96
+                },
+                {
+                    "from": {
+                        "lat": 5.180774,
+                        "lng": 97.1343494
+                    },
+                    "to": {
+                        "lat": 5.1785885,
+                        "lng": 97.1372288
+                    },
+                    "distance_km": 0.4,
+                    "duration_min": 0.6
+                },
+                {
+                    "from": {
+                        "lat": 5.1785885,
+                        "lng": 97.1372288
+                    },
+                    "to": {
+                        "lat": 5.1819566,
+                        "lng": 97.1390353
+                    },
+                    "distance_km": 0.42,
+                    "duration_min": 0.64
+                },
+                {
+                    "from": {
+                        "lat": 5.1819566,
+                        "lng": 97.1390353
+                    },
+                    "to": {
+                        "lat": 5.1825022,
+                        "lng": 97.1398445
+                    },
+                    "distance_km": 0.11,
+                    "duration_min": 0.16
+                },
+                {
+                    "from": {
+                        "lat": 5.1825022,
+                        "lng": 97.1398445
+                    },
+                    "to": {
+                        "lat": 5.1823959,
+                        "lng": 97.1383146
+                    },
+                    "distance_km": 0.17,
+                    "duration_min": 0.25
+                },
+                {
+                    "from": {
+                        "lat": 5.1823959,
+                        "lng": 97.1383146
+                    },
+                    "to": {
+                        "lat": 5.179011,
+                        "lng": 97.1361177
+                    },
+                    "distance_km": 0.45,
+                    "duration_min": 0.67
+                },
+                {
+                    "from": {
+                        "lat": 5.179011,
+                        "lng": 97.1361177
+                    },
+                    "to": {
+                        "lat": 5.17897,
+                        "lng": 97.1360797
+                    },
+                    "distance_km": 0.01,
+                    "duration_min": 0.01
+                },
+                {
+                    "from": {
+                        "lat": 5.17897,
+                        "lng": 97.1360797
+                    },
+                    "to": {
+                        "lat": 5.1741101,
+                        "lng": 97.1367279
+                    },
+                    "distance_km": 0.55,
+                    "duration_min": 0.82
+                },
+                {
+                    "from": {
+                        "lat": 5.1741101,
+                        "lng": 97.1367279
+                    },
+                    "to": {
+                        "lat": 5.1740251,
+                        "lng": 97.1320675
+                    },
+                    "distance_km": 0.52,
+                    "duration_min": 0.77
+                },
+                {
+                    "from": {
+                        "lat": 5.1740251,
+                        "lng": 97.1320675
+                    },
+                    "to": {
+                        "lat": 5.1784953,
+                        "lng": 97.1326095
+                    },
+                    "distance_km": 0.5,
+                    "duration_min": 0.75
+                }
+            ],
+            "waypoints": [
+                {
+                    "name": "J&T Express Lhokseumawe",
+                    "lat": 5.17735,
+                    "lng": 97.15241
+                },
+                {
+                    "name": "toko anwar dinamo  no.135",
+                    "lat": 5.1789659,
+                    "lng": 97.1480544
+                },
+                {
+                    "name": "Kecamatan Banda Sakti  jl merdeka Timur no 135 mon geudong kecamatan banda sakti kota lhokseumawe,aceh 24351",
+                    "lat": 5.1810627,
+                    "lng": 97.1451209
+                },
+                {
+                    "name": "Mon Geudong Lhokseumawe",
+                    "lat": 5.180779,
+                    "lng": 97.1443629
+                },
+                {
+                    "name": "Ayam Geprek Om Win, Jalan Merdeka No.1, Kuta Blang",
+                    "lat": 5.1807665,
+                    "lng": 97.1443592
+                },
+                {
+                    "name": "Islamic Center Lhokseumawe, Simpang Empat",
+                    "lat": 5.1790529,
+                    "lng": 97.1417385
+                },
+                {
+                    "name": "Badan Pertanahan Nasional Lhokseumawe, Mon Geudong. Kantor Pertanahan",
+                    "lat": 5.179994,
+                    "lng": 97.1406809
+                },
+                {
+                    "name": "JALAN MERDEKA TIMUR , MON GEUDONG KOTA LHOKSEUMAWE",
+                    "lat": 5.180477,
+                    "lng": 97.1403807
+                },
+                {
+                    "name": "jalan PWI 2 no 9, mongeudong lhokseumawe",
+                    "lat": 5.1774672,
+                    "lng": 97.139078
+                },
+                {
+                    "name": "PT. Dunia Barusa - Dealer Toyota Lhokseumawe, Jalan Merdeka Barat No.76, Mon Geudong",
+                    "lat": 5.180774,
+                    "lng": 97.1343494
+                },
+                {
+                    "name": "madina laundry no 53A mon geudong  jalan merdeka timur, no 53A Mon Geudong Lhokseumawe",
+                    "lat": 5.1785885,
+                    "lng": 97.1372288
+                },
+                {
+                    "name": "Jl. Merdeka No. 146, Mon Geudong Kantor Pajak Lhokseumawe",
+                    "lat": 5.1819566,
+                    "lng": 97.1390353
+                },
+                {
+                    "name": "Kantor Pelayanan Pajak Pratama Lhokseumawe, Jalan Merdeka No.146, Kuta Blang",
+                    "lat": 5.1825022,
+                    "lng": 97.1398445
+                },
+                {
+                    "name": "RS Yayasan Kasih Ibu, Jalan Merdeka Timur No.17, Kuta Blang",
+                    "lat": 5.1823959,
+                    "lng": 97.1383146
+                },
+                {
+                    "name": "PT. ACEH MANDIRI UTAMA, Jalan Merdeka Timur, Mon Geudong",
+                    "lat": 5.179011,
+                    "lng": 97.1361177
+                },
+                {
+                    "name": "OYO 2972 Wisma Sartika, Jalan Merdeka Timur No.131, Mon Geudong",
+                    "lat": 5.17897,
+                    "lng": 97.1360797
+                },
+                {
+                    "name": "Dinas Pekerjaan Umum dan Perumahan Rakyat Kota Lhokseumawe, Jl. Stadion, Mon Geudong",
+                    "lat": 5.1741101,
+                    "lng": 97.1367279
+                },
+                {
+                    "name": "CV. Berkat Harapan Kita, Jalan Merdeka Timur",
+                    "lat": 5.1740251,
+                    "lng": 97.1320675
+                },
+                {
+                    "name": "Terminal Bus Lhokseumawe, Jalan Merdeka Barat No.58, Mon Geudong",
+                    "lat": 5.1784953,
+                    "lng": 97.1326095
+                }
+            ]
+        },
+        {
+            "total_distance_km": 5.71,
+            "total_duration_min": 8.57,
+            "polyline": [
+                {
+                    "from": {
+                        "lat": 5.17735,
+                        "lng": 97.15241
+                    },
+                    "to": {
+                        "lat": 5.1789659,
+                        "lng": 97.1480544
+                    },
+                    "distance_km": 0.51,
+                    "duration_min": 0.77
+                },
+                {
+                    "from": {
+                        "lat": 5.1789659,
+                        "lng": 97.1480544
+                    },
+                    "to": {
+                        "lat": 5.1810627,
+                        "lng": 97.1451209
+                    },
+                    "distance_km": 0.4,
+                    "duration_min": 0.6
+                },
+                {
+                    "from": {
+                        "lat": 5.1810627,
+                        "lng": 97.1451209
+                    },
+                    "to": {
+                        "lat": 5.180779,
+                        "lng": 97.1443629
+                    },
+                    "distance_km": 0.09,
+                    "duration_min": 0.13
+                },
+                {
+                    "from": {
+                        "lat": 5.180779,
+                        "lng": 97.1443629
+                    },
+                    "to": {
+                        "lat": 5.1807665,
+                        "lng": 97.1443592
+                    },
+                    "distance_km": 0.0,
+                    "duration_min": 0.0
+                },
+                {
+                    "from": {
+                        "lat": 5.1807665,
+                        "lng": 97.1443592
+                    },
+                    "to": {
+                        "lat": 5.1790529,
+                        "lng": 97.1417385
+                    },
+                    "distance_km": 0.35,
+                    "duration_min": 0.52
+                },
+                {
+                    "from": {
+                        "lat": 5.1790529,
+                        "lng": 97.1417385
+                    },
+                    "to": {
+                        "lat": 5.179994,
+                        "lng": 97.1406809
+                    },
+                    "distance_km": 0.16,
+                    "duration_min": 0.24
+                },
+                {
+                    "from": {
+                        "lat": 5.179994,
+                        "lng": 97.1406809
+                    },
+                    "to": {
+                        "lat": 5.180477,
+                        "lng": 97.1403807
+                    },
+                    "distance_km": 0.06,
+                    "duration_min": 0.09
+                },
+                {
+                    "from": {
+                        "lat": 5.180477,
+                        "lng": 97.1403807
+                    },
+                    "to": {
+                        "lat": 5.1774672,
+                        "lng": 97.139078
+                    },
+                    "distance_km": 0.36,
+                    "duration_min": 0.55
+                },
+                {
+                    "from": {
+                        "lat": 5.1774672,
+                        "lng": 97.139078
+                    },
+                    "to": {
+                        "lat": 5.1819566,
+                        "lng": 97.1390353
+                    },
+                    "distance_km": 0.5,
+                    "duration_min": 0.75
+                },
+                {
+                    "from": {
+                        "lat": 5.1819566,
+                        "lng": 97.1390353
+                    },
+                    "to": {
+                        "lat": 5.1825022,
+                        "lng": 97.1398445
+                    },
+                    "distance_km": 0.11,
+                    "duration_min": 0.16
+                },
+                {
+                    "from": {
+                        "lat": 5.1825022,
+                        "lng": 97.1398445
+                    },
+                    "to": {
+                        "lat": 5.1823959,
+                        "lng": 97.1383146
+                    },
+                    "distance_km": 0.17,
+                    "duration_min": 0.25
+                },
+                {
+                    "from": {
+                        "lat": 5.1823959,
+                        "lng": 97.1383146
+                    },
+                    "to": {
+                        "lat": 5.179011,
+                        "lng": 97.1361177
+                    },
+                    "distance_km": 0.45,
+                    "duration_min": 0.67
+                },
+                {
+                    "from": {
+                        "lat": 5.179011,
+                        "lng": 97.1361177
+                    },
+                    "to": {
+                        "lat": 5.17897,
+                        "lng": 97.1360797
+                    },
+                    "distance_km": 0.01,
+                    "duration_min": 0.01
+                },
+                {
+                    "from": {
+                        "lat": 5.17897,
+                        "lng": 97.1360797
+                    },
+                    "to": {
+                        "lat": 5.1741101,
+                        "lng": 97.1367279
+                    },
+                    "distance_km": 0.55,
+                    "duration_min": 0.82
+                },
+                {
+                    "from": {
+                        "lat": 5.1741101,
+                        "lng": 97.1367279
+                    },
+                    "to": {
+                        "lat": 5.1740251,
+                        "lng": 97.1320675
+                    },
+                    "distance_km": 0.52,
+                    "duration_min": 0.77
+                },
+                {
+                    "from": {
+                        "lat": 5.1740251,
+                        "lng": 97.1320675
+                    },
+                    "to": {
+                        "lat": 5.1785885,
+                        "lng": 97.1372288
+                    },
+                    "distance_km": 0.76,
+                    "duration_min": 1.15
+                },
+                {
+                    "from": {
+                        "lat": 5.1785885,
+                        "lng": 97.1372288
+                    },
+                    "to": {
+                        "lat": 5.180774,
+                        "lng": 97.1343494
+                    },
+                    "distance_km": 0.4,
+                    "duration_min": 0.6
+                },
+                {
+                    "from": {
+                        "lat": 5.180774,
+                        "lng": 97.1343494
+                    },
+                    "to": {
+                        "lat": 5.1784953,
+                        "lng": 97.1326095
+                    },
+                    "distance_km": 0.32,
+                    "duration_min": 0.48
+                }
+            ],
+            "waypoints": [
+                {
+                    "name": "J&T Express Lhokseumawe",
+                    "lat": 5.17735,
+                    "lng": 97.15241
+                },
+                {
+                    "name": "toko anwar dinamo  no.135",
+                    "lat": 5.1789659,
+                    "lng": 97.1480544
+                },
+                {
+                    "name": "Kecamatan Banda Sakti  jl merdeka Timur no 135 mon geudong kecamatan banda sakti kota lhokseumawe,aceh 24351",
+                    "lat": 5.1810627,
+                    "lng": 97.1451209
+                },
+                {
+                    "name": "Mon Geudong Lhokseumawe",
+                    "lat": 5.180779,
+                    "lng": 97.1443629
+                },
+                {
+                    "name": "Ayam Geprek Om Win, Jalan Merdeka No.1, Kuta Blang",
+                    "lat": 5.1807665,
+                    "lng": 97.1443592
+                },
+                {
+                    "name": "Islamic Center Lhokseumawe, Simpang Empat",
+                    "lat": 5.1790529,
+                    "lng": 97.1417385
+                },
+                {
+                    "name": "Badan Pertanahan Nasional Lhokseumawe, Mon Geudong. Kantor Pertanahan",
+                    "lat": 5.179994,
+                    "lng": 97.1406809
+                },
+                {
+                    "name": "JALAN MERDEKA TIMUR , MON GEUDONG KOTA LHOKSEUMAWE",
+                    "lat": 5.180477,
+                    "lng": 97.1403807
+                },
+                {
+                    "name": "jalan PWI 2 no 9, mongeudong lhokseumawe",
+                    "lat": 5.1774672,
+                    "lng": 97.139078
+                },
+                {
+                    "name": "Jl. Merdeka No. 146, Mon Geudong Kantor Pajak Lhokseumawe",
+                    "lat": 5.1819566,
+                    "lng": 97.1390353
+                },
+                {
+                    "name": "Kantor Pelayanan Pajak Pratama Lhokseumawe, Jalan Merdeka No.146, Kuta Blang",
+                    "lat": 5.1825022,
+                    "lng": 97.1398445
+                },
+                {
+                    "name": "RS Yayasan Kasih Ibu, Jalan Merdeka Timur No.17, Kuta Blang",
+                    "lat": 5.1823959,
+                    "lng": 97.1383146
+                },
+                {
+                    "name": "PT. ACEH MANDIRI UTAMA, Jalan Merdeka Timur, Mon Geudong",
+                    "lat": 5.179011,
+                    "lng": 97.1361177
+                },
+                {
+                    "name": "OYO 2972 Wisma Sartika, Jalan Merdeka Timur No.131, Mon Geudong",
+                    "lat": 5.17897,
+                    "lng": 97.1360797
+                },
+                {
+                    "name": "Dinas Pekerjaan Umum dan Perumahan Rakyat Kota Lhokseumawe, Jl. Stadion, Mon Geudong",
+                    "lat": 5.1741101,
+                    "lng": 97.1367279
+                },
+                {
+                    "name": "CV. Berkat Harapan Kita, Jalan Merdeka Timur",
+                    "lat": 5.1740251,
+                    "lng": 97.1320675
+                },
+                {
+                    "name": "madina laundry no 53A mon geudong  jalan merdeka timur, no 53A Mon Geudong Lhokseumawe",
+                    "lat": 5.1785885,
+                    "lng": 97.1372288
+                },
+                {
+                    "name": "PT. Dunia Barusa - Dealer Toyota Lhokseumawe, Jalan Merdeka Barat No.76, Mon Geudong",
+                    "lat": 5.180774,
+                    "lng": 97.1343494
+                },
+                {
+                    "name": "Terminal Bus Lhokseumawe, Jalan Merdeka Barat No.58, Mon Geudong",
+                    "lat": 5.1784953,
+                    "lng": 97.1326095
+                }
+            ]
+        }
+    ]
+}
